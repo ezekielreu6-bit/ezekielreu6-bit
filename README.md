@@ -106,19 +106,7 @@ I build SaaS products end to end, from the first commit to billing, security and
 [![Visit](https://img.shields.io/badge/Visit-sw.voryn.xyz-6366f1?style=flat-square)](https://sw.voryn.xyz)
 
 </td>
-<td width="50%" valign="top">
 
-### 💻 [Voryn Labs](https://github.com/Voryn-Labs)
-*Independent multi-platform software studio code.*
-
-- 🎵 Musyn — open-source iPhone music player
-- 📱 Cloudified — original-quality photo/video backup
-- 📺 VividOrbit, Navigy, Excly and more
-- Privacy-first tools across iOS, macOS, and Android
-
-[![GitHub](https://img.shields.io/badge/Code-github.com/Voryn--Labs-181717?style=flat-square&logo=github)](https://github.com/Voryn-Labs)
-
-</td>
 </tr>
 </table>
 
